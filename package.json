@@ -11,13 +11,13 @@
     "lint:fix": "npm run lint -- --fix && prettier --write --list-different .",
     "e2e": "playwright test",
     "server": "docker compose up --build",
-    "sign": "npx @grafana/sign-plugin@latest --signatureType private --rootUrls http://localhost:4000"
+    "sign": "npx --yes @grafana/sign-plugin@latest"
   },
   "author": "Aref karimi",
   "license": "Apache-2.0",
   "devDependencies": {
     "@grafana/eslint-config": "^8.0.0",
-    "@grafana/plugin-e2e": "^1.17.1",
+    "@grafana/plugin-e2e": "^2.0.2",
     "@grafana/tsconfig": "^2.0.0",
     "@playwright/test": "^1.52.0",
     "@stylistic/eslint-plugin-ts": "^2.9.0",
